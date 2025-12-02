@@ -1,0 +1,1353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TOPTECH Style Shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amarante&family=Creepster&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- ================== NAVIGATION ================== -->
+  <nav>
+    <img style="width: 90px;height: 90px;border-radius: 50%;margin-left: 90px;" src="https://img.freepik.com/free-vector/gradient-gaming-logo-template_52683-132733.jpg?semt=ais_hybrid&w=740&q=80" alt="">
+    <h1 class="h1" style="font-family: Amarante, serif; font-weight: 400;">GIMING</h1>
+    <ul>
+      <li><a href="#H">Home</a></li>
+      <li><a href="#A">About</a></li>
+      <li><a href="#p">Product</a></li>
+      <li><a href="#c">Contact</a></li>
+    </ul>
+
+   
+  </nav>
+
+  <!-- ================== BANNER SLIDER ================== -->
+  <div id="H" class="slider">
+    <!-- Radio Buttons -->
+    <input type="radio" name="slide" id="s1" checked>
+    <input type="radio" name="slide" id="s2">
+    <input type="radio" name="slide" id="s3">
+    <input type="radio" name="slide" id="s4">
+    <input type="radio" name="slide" id="s5">
+
+    <!-- Slides -->
+    <div class="slides">
+      <div class="slide s1">
+        <img width="80%" height="450px" src="https://storage-asset.msi.com/global/picture/article/seo_1747626003682aa8138be116.37770350.jpeg" alt="">
+      </div>
+      <div class="slide s2">
+        <img width="80%" height="450px" src="https://toptechkh.com/wp-content/uploads/2025/10/1-41-400x400.jpg" alt="">
+      </div>
+      <div class="slide s3">
+        <img width="80%" height="450px" src="https://mms.businesswire.com/media/20210111005169/en/851040/5/hx-press-image-all-products-1000x611.jpg?download=1" alt="">
+      </div>
+      <div class="slide s4">
+        <img src="https://www.tech-wonders.com/wp-content/uploads/2022/07/Best-Laptops-for-Online-Gaming.png" alt="">
+      </div>
+      <div class="slide s5">
+        <img width="80%" height="450px" src="https://www.stuff.tv/wp-content/uploads/sites/2/2022/05/Gaming-laptops-lead.jpg?quality=75" alt="">
+      </div>
+    </div>
+
+    <!-- Dot Navigation -->
+    <div class="dots">
+      <label for="s1"></label>
+      <label for="s2"></label>
+      <label for="s3"></label>
+      <label for="s4"></label>
+      <label for="s5"></label>
+    </div>
+  </div>
+
+
+  <!-- >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> -->
+
+<div id="A" class="about">
+  <div style="width: 100%; height: 100px; background-color: white;"></div>
+  <p style="
+        color: black;
+        font-size: 50px;
+        font-weight: bold;
+        text-align: center;
+        padding-top: 50px;
+      ">
+    About 
+  </p>
+  <hr size="5px" width="100px" style="background-color: black; margin: 20px auto" >
+
+  <div class="content">
+    <div class="img">
+      <img style="width: 500px;height: 600px;"
+        src="https://png.pngtree.com/png-clipart/20200826/original/pngtree-web-development-website-web-design-png-image_5487452.jpg"
+        alt=""
+      />
+    </div>
+    <div class="detail">
+
+
+
+      <p class="OT" style="color: gray; font-size: 20px">
+        I believe that great design is not just about how it looks, but
+        how it works and how it makes people feel. Every project is an
+        opportunity to solve problems and create connections that matter.
+      </p>
+
+      <p    style="color: gray; font-size: 20px">
+        When I'm not designing, you'll find me exploring new technologies,
+        sketching ideas, or seeking inspiration in nature and
+        architecture.
+      </p>
+
+     
+    </div>
+  </div>
+</div>
+ 
+  <!-- ================== LAPTOP PRODUCTS ================== -->
+  <div id="p" class="full-product">
+  
+    <div class="actions">
+      <input type="text" placeholder="Search..." id="searchBox">
+      <span class="cart" style="cursor: pointer;">🛒</span>
+    </div>
+    
+    <hr size="5px" width="100px" style="background-color: black; margin: 20px auto" >
+  
+<div id="popup" class="popup" style="display:none;">
+  <div class="popup-content">
+    <span id="closePopup" style="cursor:pointer;">&times;</span>
+    <div id="popup-body"></div>
+  </div>
+</div>
+
+
+
+    <div class="Container">
+    <!-- Product 1 -->
+    <div class="box">
+      <div class="badge">NEW</div>
+      <div class="Product">
+        <img src="https://toptechkh.com/wp-content/uploads/2025/07/1-29.jpg" alt="">
+        <p>MSI Cyborg 15 B2RWFKG-052KH</p>
+      </div>
+      <div class="spec">
+        <p><strong>CPU:</strong> Intel® Core™ i7</p>
+        <p><strong>GPU:</strong> NVIDIA® RTX™ 5060 8GB</p>
+        <p><strong>RAM:</strong> 16GB DDR5</p>
+        <p><strong>Storage:</strong> 512GB SSD</p>
+        <p><strong>OS:</strong> Windows 11 Home</p>
+        <p><strong>Display:</strong> 15.6" FHD 144Hz</p>
+        <p><strong>Warranty:</strong> 2 Years</p>
+      </div>
+      <div class="price">
+        <span>$1,099</span> <del>$1,199</del>
+      </div>
+      <button class="add-cart">Add to Cart</button>
+       <!-- Icons -->
+  <div class="icons">
+    <i class="heart-icon  fa-regular fa-heart"></i>
+    <i class="fa-sharp fa-thin fa-arrow-down-arrow-up"></i>
+    <i class="fa-regular fa-eye" id="eyeIcon"></i>
+  </div>
+    </div>
+
+    <!-- Product 2 -->
+  <div class="box">
+  <div class="badge">SALE</div>
+  
+  <div class="Product">
+    <img src="https://toptechkh.com/wp-content/uploads/2025/05/5-9.png" alt="">
+    <p>ASUS TUF Gaming F16 2025 FX608JHR-RV038W</p>
+  </div>
+  
+  <div class="spec">
+     <p><strong>CPU:</strong> Intel® Core™ i7-14650HX</p>
+     <p><strong>GPU:</strong> RTX™ 5050 8GB GDDR7</p>
+     <p><strong>RAM:</strong> 16GB DDR5</p>
+     <p><strong>Storage:</strong> 1TB M.2 PCIe® 4.0</p>
+     <p><strong>Display:</strong> 16" FHD+ 165Hz</p>
+     <p><strong>OS:</strong> Windows 11 Home</p>
+     <p><strong>Warranty:</strong> 2 Years Warranty</p>
+  </div>
+  
+  <div class="price">
+    <span>$3999</span>
+  </div>
+  
+<button class="add-cart">Add to Cart</button>
+  
+  <!-- Icons -->
+  <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+</div>
+<!-- Product 3 -->
+<div class="box">
+    <div class="badge">SALE</div>
+    <div class="Product">
+      <img src="https://toptechkh.com/wp-content/uploads/2025/04/4-19-400x400.webp" alt="">
+      <p>MSI Vector 16 HX AI A2XWHG-011KH</p>
+    </div>
+    <div class="spec">
+       <p><strong>CPU:</strong> Intel® Core™ Ultra 7 255HX</p>
+       <p><strong>GPU:</strong> NVIDIA® RTX™ 5070Ti 12GB</p>
+       <p><strong>RAM:</strong> 16GB DDR5</p>
+       <p><strong>Storage:</strong> 512GB PCIe® 4.0</p>
+       <p><strong>Display:</strong> 16” QHD+ IPS 240Hz</p>
+       <p><strong>OS:</strong> Windows 11 Home</p>
+       <p><strong>Warranty:</strong> 2 Years Warranty</p>
+    </div>
+    <div class="price">
+      <span>$1499</span> <del>$1550</del>
+    </div>
+   <button class="add-cart">Add to Cart</button>
+    <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+</div>
+
+<!-- Product 4 -->
+<div class="box">
+    <div class="badge">SALE</div>
+    <div class="Product">
+      <img src="https://toptechkh.com/wp-content/uploads/2025/07/5-6-400x400.webp" alt="">
+      <p>ASUS TUF Gaming F16 2025 FX608JHR-RV038W</p>
+    </div>
+    <div class="spec">
+       <p><strong>CPU:</strong> Intel® Core™ i7-14650HX</p>
+       <p><strong>GPU:</strong> RTX™ 5050 8GB GDDR7</p>
+       <p><strong>RAM:</strong> 16GB DDR5</p>
+       <p><strong>Storage:</strong> 1TB M.2 PCIe® 4.0</p>
+       <p><strong>Display:</strong> 16" FHD+ 165Hz</p>
+       <p><strong>OS:</strong> Windows 11 Home</p>
+       <p><strong>Warranty:</strong> 2 Years Warranty</p>
+    </div>
+    <div class="price">
+      <span>$1048</span> <del>$1070</del>
+    </div>
+  <button class="add-cart">Add to Cart</button>
+    <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+</div>
+
+<!-- Product 5 -->
+<div class="box">
+    <div class="badge">SALE</div>
+    <div class="Product">
+      <img src="https://toptechkh.com/wp-content/uploads/2025/05/4-6-400x400.webp" alt="">
+      <p>MSI Vector A18 HX A9WHG-035KH</p>
+    </div>
+
+    <div class="spec">
+      <p><strong>CPU:</strong> Intel® Core™ Ultra 7155H</p>
+      <p><strong>RAM:</strong>16GB LPDDR5</p>
+      <p><strong>Storage:</strong> 1TB PCIe® 4.0</p>
+      <p><strong>OS:</strong> Windows 11 Home</p>
+      <p><strong>Display:</strong> 16” QHD+IPS</p>
+      <p><strong>Warranty:</strong> 2 Years Premium Care</p>
+    </div>
+    <div class="price">
+      <span>$2,799</span>
+    </div>
+    <button class="add-cart">Add to Cart</button>
+    <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+</div>
+
+<!-- Product 6 -->
+<div class="box">
+    <div class="badge">SALE</div>
+    <div class="Product">
+      <img src="https://toptechkh.com/wp-content/uploads/2025/01/5-21-400x400.webp" alt="">
+      <p>MSI Katana 17 B13VFK-1427KH</p>
+    </div>
+    <div class="spec">
+       <p><strong>CPU:</strong>   Intel® Core™ i7-13620H</p>
+       <p><strong>GPU:</strong>NVIDIA® RTX™ 4060 8GB</p>
+       <p><strong>RAM:</strong> 16GB DDR5</p>
+       <p><strong>Storage:</strong> :1TB PCIe® 4.0</p>
+       <p><strong>Display:</strong> 17.3" QHD+ 240Hz</p>
+       <p><strong>OS:</strong> Windows 11 Home</p>
+       <p><strong>Warranty:</strong> 2 Years Warranty</p>
+    </div>
+    <div class="price">
+      <span>$1099</span> 
+    </div>
+  <button class="add-cart">Add to Cart</button>
+    <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+</div>
+
+<!-- Product 7 -->
+<div class="box">
+    <div class="badge">SALE</div>
+    <div class="Product">
+      <img src="https://toptechkh.com/wp-content/uploads/2025/02/2-21-400x400.webp" alt="">
+      <p>ASUS ROG Strix G16 G614JI-N3424W</p>
+    </div>
+    <div class="spec">
+       <p><strong>CPU:</strong>  Intel® Core™i7-13650HX</p>
+       <p><strong>GPU:</strong>RTX™ 4070 8GB</p>
+       <p><strong>RAM:</strong> 16GB DDR5</p>
+       <p><strong>Storage:</strong>1TB PCIe® 4.0</p>
+       <p><strong>Display:</strong> 16"FHD+IPS 165Hz</p>
+       <p><strong>OS:</strong> Windows 11 Home</p>
+       <p><strong>Warranty:</strong> 2 Years Warranty</p>
+    </div>
+    <div class="price">
+      <span>$1549</span> 
+    </div>
+  <button class="add-cart">Add to Cart</button>
+    <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+</div>
+
+<!-- Product 8 -->
+<div class="box">
+    <div class="badge">SALE</div>
+    <div class="Product">
+      <img src="https://toptechkh.com/wp-content/uploads/2025/08/1-102-400x400.jpg" alt="">
+      <p>Lenovo LOQ 15IRX9</p>
+    </div>
+    <div class="spec">
+       <p><strong>CPU:</strong> Intel® Core™ i7-14650HX</p>
+       <p><strong>GPU:</strong> RTX™ 5050 8GB GDDR7</p>
+       <p><strong>RAM:</strong> 16GB DDR5</p>
+       <p><strong>Storage:</strong> 1TB M.2 PCIe® 4.0</p>
+       <p><strong>Display:</strong> 16" FHD+ 165Hz</p>
+       <p><strong>OS:</strong> Windows 11 Home</p>
+       <p><strong>Warranty:</strong> 2 Years Warranty</p>
+    </div>
+    <div class="price">
+      <span>$1048</span> <del>$1070</del>
+    </div>
+   <button class="add-cart">Add to Cart</button>
+    <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+</div>
+
+<!-- Product 9 -->
+<div class="box">
+    <div class="badge">SALE</div>
+    <div class="Product">
+      <img src="https://toptechkh.com/wp-content/uploads/2025/03/4-2-400x400.webp" alt="">
+      <p>ASUS Zenbook S16 UM5606KA-RK061W</p>
+    </div>
+    <div class="spec">
+       <p><strong>CPU:</strong> Intel® Core™ i7-14650HX</p>
+       <p><strong>RAM:</strong> 16GB DDR5</p>
+       <p><strong>Storage:</strong> 1TB M.2 PCIe® 4.0</p>
+       <p><strong>Display:</strong> 16" FHD+ 165Hz</p>
+       <p><strong>OS:</strong> Windows 11 Home</p>
+       <p><strong>Warranty:</strong> 2 Years Warranty</p>
+    </div>
+    <div class="price">
+      <span>$1,299</span>
+    </div>
+    <button class="add-cart">Add to Cart</button>
+    <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+</div>
+
+<!-- Product 10 -->
+<div class="box">
+    <div class="badge">SALE</div>
+    <div class="Product">
+      <img src="https://toptechkh.com/wp-content/uploads/2025/05/4-5-400x400.webp" alt="">
+      <p>ASUS TUF Gaming F16 2025 FX608JHR-RV038W</p>
+    </div>
+    <div class="spec">
+       <p><strong>CPU:</strong> Intel® Core™ i7-14650HX</p>
+       <p><strong>GPU:</strong> RTX™ 5050 8GB GDDR7</p>
+       <p><strong>RAM:</strong> 16GB DDR5</p>
+       <p><strong>Storage:</strong> 1TB M.2 PCIe® 4.0</p>
+       <p><strong>Display:</strong> 16" FHD+ 165Hz</p>
+       <p><strong>OS:</strong> Windows 11 Home</p>
+       <p><strong>Warranty:</strong> 2 Years Warranty</p>
+    </div>
+    <div class="price">
+      <span>$2079</span>
+    </div>
+  <button class="add-cart">Add to Cart</button>
+    <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+</div>
+
+<!-- Product 11 -->
+<div class="box">
+    <div class="badge">SALE</div>
+    <div class="Product">
+      <img src="https://toptechkh.com/wp-content/uploads/2025/05/5-9.png" alt="">
+      <p>ASUS TUF Gaming F16 2025 FX608JHR-RV038W</p>
+    </div>
+    <div class="spec">
+       <p><strong>CPU:</strong> Intel® Core™ i7-14650HX</p>
+       <p><strong>GPU:</strong> RTX™ 5050 8GB GDDR7</p>
+       <p><strong>RAM:</strong> 16GB DDR5</p>
+       <p><strong>Storage:</strong> 1TB M.2 PCIe® 4.0</p>
+       <p><strong>Display:</strong> 16" FHD+ 165Hz</p>
+       <p><strong>OS:</strong> Windows 11 Home</p>
+       <p><strong>Warranty:</strong> 2 Years Warranty</p>
+    </div>
+    <div class="price">
+      <span>$3999</span>
+    </div>
+  <button class="add-cart">Add to Cart</button>
+    <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+</div>
+
+<!-- Product 12 -->
+<div class="box">
+    <div class="badge">SALE</div>
+    <div class="Product">
+      <img src="https://toptechkh.com/wp-content/uploads/2025/07/1-3.webp" alt="">
+      <p>Lenovo LOQ 15IRX9</p>
+    </div>
+    <div class="spec">
+       <p><strong>CPU:</strong> Intel® Core™ i7-14650HX</p>
+       <p><strong>GPU:</strong> RTX™ 5050 8GB GDDR7</p>
+       <p><strong>RAM:</strong> 16GB DDR5</p>
+       <p><strong>Storage:</strong> 1TB M.2 PCIe® 4.0</p>
+       <p><strong>Display:</strong> 16" FHD+ 165Hz</p>
+       <p><strong>OS:</strong> Windows 11 Home</p>
+       <p><strong>Warranty:</strong> 2 Years Warranty</p>
+    </div>
+    <div class="price">
+      <span>$1048</span> <del>$1070</del>
+    </div>
+   <button class="add-cart">Add to Cart</button>
+    <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+  </div>
+  <!-- Product 13 -->
+  <div class="box">
+    <div class="badge">SALE</div>
+    <div class="Product">
+      <img src="https://toptechkh.com/wp-content/uploads/2025/07/1-3.webp" alt="">
+      <p>Lenovo LOQ 15IRX9</p>
+    </div>
+    <div class="spec">
+       <p><strong>CPU:</strong> Intel® Core™ i7-14650HX</p>
+       <p><strong>GPU:</strong> RTX™ 5050 8GB GDDR7</p>
+       <p><strong>RAM:</strong> 16GB DDR5</p>
+       <p><strong>Storage:</strong> 1TB M.2 PCIe® 4.0</p>
+       <p><strong>Display:</strong> 16" FHD+ 165Hz</p>
+       <p><strong>OS:</strong> Windows 11 Home</p>
+       <p><strong>Warranty:</strong> 2 Years Warranty</p>
+    </div>
+    <div class="price">
+      <span>$1,099</span> 
+    </div>
+    <button class="add-cart">Add to Cart</button>
+    <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+  </div>
+   <!-- Product 14 -->
+  <div class="box">
+    <div class="badge">SALE</div>
+    <div class="Product">
+      <img src="https://toptechkh.com/wp-content/uploads/2025/07/1-77-400x400.jpg" alt="">
+      <p>MSI Prestige 13 AI+ Ukiyoe Edition A2VMG-093KH</p>
+    </div>
+    <div class="spec">
+       <p><strong>CPU:</strong> Intel® Core™ i7-14650HX</p>
+       <p><strong>GPU:</strong> RTX™ 5050 8GB GDDR7</p>
+       <p><strong>RAM:</strong> 16GB DDR5</p>
+       <p><strong>Storage:</strong> 1TB M.2 PCIe® 4.0</p>
+       <p><strong>Display:</strong> 16" FHD+ 165Hz</p>
+       <p><strong>OS:</strong> Windows 11 Home</p>
+       <p><strong>Warranty:</strong> 2 Years Warranty</p>
+    </div>
+    <div class="price">
+      <span>$1,099</span> 
+    </div>
+    <button class="add-cart">Add to Cart</button>
+    <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+  </div>
+   <!-- Product 15-->
+  <div class="box">
+    <div class="badge">SALE</div>
+    <div class="Product">
+      <img src="https://toptechkh.com/wp-content/uploads/2025/05/9-1-400x400.webp" alt="">
+      <p>Lenovo LOQ 15IRX9</p>
+    </div>
+    <div class="spec">
+       <p><strong>CPU:</strong> Intel® Core™ i7-14650HX</p>
+       <p><strong>GPU:</strong> RTX™ 5050 8GB GDDR7</p>
+       <p><strong>RAM:</strong> 16GB DDR5</p>
+       <p><strong>Storage:</strong> 1TB M.2 PCIe® 4.0</p>
+       <p><strong>Display:</strong> 16" FHD+ 165Hz</p>
+       <p><strong>OS:</strong> Windows 11 Home</p>
+       <p><strong>Warranty:</strong> 2 Years Warranty</p>
+    </div>
+    <div class="price">
+      <span>$1,099</span> 
+    </div>
+   <button class="add-cart">Add to Cart</button>
+    <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+  </div>
+  <!-- Product 16-->
+  <div class="box">
+    <div class="badge">SALE</div>
+    <div class="Product">
+      <img src="https://toptechkh.com/wp-content/uploads/2025/07/1-15.jpg" alt="">
+      <p>MSI Stealth A16 MercedesAMG AI+ A3XWGG-033KH</p>
+    </div>
+    <div class="spec">
+       <p><strong>GPU:</strong> NVIDIA® RTX™ 5070 8GB</p>
+       <p><strong>RAM:</strong> 32GB DDR5</p>
+       <p><strong>Storage:</strong> 2TB PCIe® 4.0</p>
+       <p><strong>Display:</strong>16" QHD+ OLED 240Hz</p>
+       <p><strong>OS:</strong> Windows 11 Home</p>
+       <p><strong>Warranty:</strong> 2 Years Warranty</p>
+    </div>
+    <div class="price">
+      <span>$2399</span> 
+    </div>
+    <button class="add-cart">Add to Cart</button>
+    <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+  </div>
+  <!-- Product 17-->
+  <div class="box">
+    <div class="badge">SALE</div>
+    <div class="Product">
+      <img src="https://toptechkh.com/wp-content/uploads/2025/05/8-3-400x400.png" alt="">
+      <p>ROG Strix SCAR 18 2025 G835LX-SA181W</p>
+    </div>
+    <div class="spec">
+       <p><strong>CPU:</strong> Intel® Core™ Ultra 9 275HX</p>
+       <p><strong>GPU:</strong>RTX™ 5090 24GB GDDR7</p>
+       <p><strong>RAM:</strong> 64GB DDR5 </p>
+       <p><strong>Storage:</strong>2TB PCIe® 4.0</p>
+       <p><strong>Display:</strong> 18" 2.5K Mini LED 240Hz</p>
+       <p><strong>OS:</strong> Windows 11 Home</p>
+       <p><strong>Warranty:</strong> 2 Years Warranty</p>
+    </div>
+    <div class="price">
+      <span>$ 4,199</span> 
+    </div>
+    <button class="add-cart">Add to Cart</button>
+    <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+  </div>
+  <!-- Product 18-->
+  <div class="box">
+    <div class="badge">SALE</div>
+    <div class="Product">
+      <img src="https://toptechkh.com/wp-content/uploads/2025/04/3-21-400x400.webp" alt="">
+      <p>MSI Raider A18 HX A9WJG- 034KH</p>
+    </div>
+    <div class="spec">
+       <p><strong>CPU:</strong> AMD Ryzen™ 9 9955HX3D</p>
+       <p><strong>GPU:</strong> NVIDIA® RTX™ 5090 24GB</p>
+       <p><strong>RAM:</strong> 64GB DDR5</p>
+       <p><strong>Storage:</strong> 2TB PCIe® 4.0</p>
+       <p><strong>Display:</strong> 18"UHD+ 120Hz</p>
+       <p><strong>OS:</strong> Windows 11 Home</p>
+       <p><strong>Warranty:</strong> 2 Years Warranty</p>
+    </div>
+    <div class="price">
+      <span>$3,999</span> 
+    </div>
+    <button class="add-cart">Add to Cart</button>
+    <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+  </div>
+  <!-- Product 19-->
+  <div class="box">
+    <div class="badge">SALE</div>
+    <div class="Product">
+      <img src="https://toptechkh.com/wp-content/uploads/2025/03/4-1-400x400.webp" alt="">
+      <p>ASUS Vivobook S16 S5606MA-MX103</p>
+    </div>
+    <div class="spec">
+       <p><strong>CPU:</strong> Intel® Core™ i7-14650HX</p>
+       <p><strong>RAM:</strong> 16GB DDR5</p>
+       <p><strong>Storage:</strong> 1TB M.2 PCIe® 4.0</p>
+       <p><strong>Display:</strong> 16" FHD+ 165Hz</p>
+       <p><strong>OS:</strong> Windows 11 Home</p>
+       <p><strong>Warranty:</strong> 2 Years Warranty</p>
+    </div>
+    <div class="price">
+      <span>$1,099</span> 
+    </div>
+   <button class="add-cart">Add to Cart</button>
+    <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+  </div>
+   <!-- Product 20-->
+  <div class="box">
+    <div class="badge">SALE</div>
+    <div class="Product">
+      <img src="https://toptechkh.com/wp-content/uploads/2025/07/5-4-400x400.webp" alt="">
+      <p>Lenovo Yoga Slim 7i (14″,9) 14IMH9</p>
+    </div>
+    <div class="spec">
+       <p><strong>CPU:</strong> Intel® Core™ Ultra 7 155H</p>
+       <p><strong>RAM:</strong>16GB LPDDR5x</p>
+       <p><strong>Storage:</strong> 1TB SSD M.2  PCIe® 4.0</p>
+       <p><strong>Display:</strong>14" WUXGA OLED</p>
+       <p><strong>OS:</strong> Windows 11 Home</p>
+       <p><strong>Warranty:</strong>  3 Years Premium Care</p>
+    </div>
+    <div class="price">
+      <span>$</span> 
+    </div>
+    <button class="add-cart">Add to Cart</button>
+    <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+  </div>
+ 
+    <!-- ================== Desktop ================== -->
+   <!-- Desktop Box1 -->
+    <div class="box">
+      <div class="badge">SALE</div>
+      <div class="Product">
+        <img src="https://toptechkh.com/wp-content/uploads/2025/04/3-21-400x400.png" alt="">
+        <p>Lenovo ThinkCentre M70t Gen 5-Black</p>
+      </div>
+      <div class="spec">
+        <p><strong>CPU:</strong> Intel® Core™ i3-14100</p>
+        <p><strong>RAM:</strong> 16GB DDR5</p>
+        <p><strong>Storage:</strong> 512GB</p>
+        <p><strong>Graphics:</strong> Intel® UHD Graphics 730</p>
+        <p><strong>OS:</strong> None</p>
+        <p><strong>Warranty:</strong> 3 Years</p>
+      </div>
+      <div class="price">
+        <span>$569</span>
+      </div>
+      <button class="add-cart">Add to Cart</button>
+       <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+</div>
+   
+
+   <!-- Desktop Box2 -->
+    <div class="box">
+      <div class="badge">SALE</div>
+      <div class="Product">
+        <img src="https://toptechkh.com/wp-content/uploads/2025/04/2-25-400x400.png" alt="">
+        <p>Lenovo ThinkCentre M70t Gen 5-Black</p>
+      </div>
+      <div class="sp">
+        <p><strong>CPU:</strong> Intel® Core™ i7-14700</p>
+        <p><strong>RAM:</strong> 16GB DDR5</p>
+        <p><strong>Storage:</strong> 512GB SSD</p>
+        <p><strong>Graphics:</strong> Intel® UHD Graphics</p>
+        <p><strong>OS:</strong> Windows 11 Home</p>
+        <p><strong>Warranty:</strong> 3 Years</p>
+      </div>
+      <div class="price">
+        <span>$759</span>
+      </div>
+      <button class="add-cart">Add to Cart</button>
+      <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+    </div>
+
+    <!-- Desktop Box3 -->
+    <div class="box">
+      <div class="badge">SALE</div>
+      <div class="Product">
+        <img src="https://toptechkh.com/wp-content/uploads/2025/04/3-21-400x400.png" alt="">
+        <p>Lenovo ThinkCentre M70t Gen 5-Black</p>
+      </div>
+      <div class="sp">
+        <p><strong>CPU:</strong> Intel® Core™ i3-14100</p>
+        <p><strong>RAM:</strong> 16GB DDR5</p>
+        <p><strong>Storage:</strong> 512GB</p>
+        <p><strong>Graphics:</strong> Intel® UHD Graphics 730</p>
+        <p><strong>OS:</strong> None</p>
+        <p><strong>Warranty:</strong> 3 Years</p>
+      </div>
+      <div class="price">
+        <span>$569</span>
+      </div>
+    <button class="add-cart">Add to Cart</button>
+      <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+    </div>
+    <!-- ==================PC Build  ================== -->
+     <!-- PC Build Box1 -->
+    <div class="box">
+      <div class="badge">SALE</div>
+      <div class="Product">
+        <img src="https://toptechkh.com/wp-content/uploads/2025/10/1-11-400x400.png" alt="">
+        <p>Mid Range PC Custom for Design & Gaming</p>
+      </div>
+      <div class="sp">
+        <p><strong> MB : </strong>MSI PRO B760M-A WIFI DDR5 </p>
+        <p><strong>CPU:</strong> Intel® Core™ i7-12700KF</p>
+        <p><strong>RAM:</strong>  16GB DDR5</p>
+        <p><strong>STORAGE : </strong> 1TB M.2  PCIe® 4.0</p>
+        <p><strong>GPU :</strong>RTX™ 5070 12G </p>
+        <p><strong>COOLING: </strong> Air Cooler</p>
+        <p><strong>POWER :</strong> 700W</p>
+        <p><strong>CASE :</strong> Cyber H1</p>
+      </div>
+      <div class="price">
+        <span>$569</span>
+      </div>
+      <button class="add-cart">Add to Cart</button>
+       <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+</div>
+     <!-- PC Build Box2 -->
+    <div class="box">
+      <div class="badge">SALE</div>
+      <div class="Product">
+        <img src="https://toptechkh.com/wp-content/uploads/2025/10/1-11-400x400.png" alt="">
+        <p>Mid Range PC Custom for Design & Gaming</p>
+      </div>
+      <div class="sp">
+        <p><strong> MB : </strong>MSI PRO B760M-A WIFI DDR5 </p>
+        <p><strong>CPU:</strong> Intel® Core™ i7-12700KF</p>
+        <p><strong>RAM:</strong>  16GB DDR5</p>
+        <p><strong>STORAGE : </strong> 1TB M.2  PCIe® 4.0</p>
+        <p><strong>GPU :</strong>RTX™ 5070 12G </p>
+        <p><strong>COOLING: </strong> Air Cooler</p>
+        <p><strong>POWER :</strong> 700W</p>
+        <p><strong>CASE :</strong> Cyber H1</p>
+      </div>
+      <div class="price">
+        <span>$569</span>
+      </div>
+     <button class="add-cart">Add to Cart</button>
+       <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+</div>
+     <!-- PC Build Box3 -->
+    <div class="box">
+      <div class="badge">SALE</div>
+      <div class="Product">
+        <img src="https://toptechkh.com/wp-content/uploads/2025/10/1-11-400x400.png" alt="">
+        <p>Mid Range PC Custom for Design & Gaming</p>
+      </div>
+      <div class="sp">
+        <p><strong> MB : </strong>MSI PRO B760M-A WIFI DDR5 </p>
+        <p><strong>CPU:</strong> Intel® Core™ i7-12700KF</p>
+        <p><strong>RAM:</strong>  16GB DDR5</p>
+        <p><strong>STORAGE : </strong> 1TB M.2  PCIe® 4.0</p>
+        <p><strong>GPU :</strong>RTX™ 5070 12G </p>
+        <p><strong>COOLING: </strong> Air Cooler</p>
+        <p><strong>POWER :</strong> 700W</p>
+        <p><strong>CASE :</strong> Cyber H1</p>
+      </div>
+      <div class="price">
+        <span>$569</span>
+      </div>
+      <button class="add-cart">Add to Cart</button>
+       <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+</div>
+     <!-- PC Build Box4 -->
+    <div class="box">
+      <div class="badge">SALE</div>
+      <div class="Product">
+        <img src="https://toptechkh.com/wp-content/uploads/2025/10/1-11-400x400.png" alt="">
+        <p>Mid Range PC Custom for Design & Gaming</p>
+      </div>
+      <div class="sp">
+        <p><strong> MB : </strong>MSI PRO B760M-A WIFI DDR5 </p>
+        <p><strong>CPU:</strong> Intel® Core™ i7-12700KF</p>
+        <p><strong>RAM:</strong>  16GB DDR5</p>
+        <p><strong>STORAGE : </strong> 1TB M.2  PCIe® 4.0</p>
+        <p><strong>GPU :</strong>RTX™ 5070 12G </p>
+        <p><strong>COOLING: </strong> Air Cooler</p>
+        <p><strong>POWER :</strong> 700W</p>
+        <p><strong>CASE :</strong> Cyber H1</p>
+      </div>
+      <div class="price">
+        <span>$569</span>
+      </div>
+     <button class="add-cart">Add to Cart</button>
+       <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+</div>
+     <!-- PC Build Box5 -->
+    <div class="box">
+      <div class="badge">SALE</div>
+      <div class="Product">
+        <img src="https://toptechkh.com/wp-content/uploads/2025/10/1-11-400x400.png" alt="">
+        <p>Mid Range PC Custom for Design & Gaming</p>
+      </div>
+      <div class="sp">
+        <p><strong> MB : </strong>MSI PRO B760M-A WIFI DDR5 </p>
+        <p><strong>CPU:</strong> Intel® Core™ i7-12700KF</p>
+        <p><strong>RAM:</strong>  16GB DDR5</p>
+        <p><strong>STORAGE : </strong> 1TB M.2  PCIe® 4.0</p>
+        <p><strong>GPU :</strong>RTX™ 5070 12G </p>
+        <p><strong>COOLING: </strong> Air Cooler</p>
+        <p><strong>POWER :</strong> 700W</p>
+        <p><strong>CASE :</strong> Cyber H1</p>
+      </div>
+      <div class="price">
+        <span>$569</span>
+      </div>
+      <button class="add-cart">Add to Cart</button>
+       <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+</div>
+     <!-- PC Build Box6 -->
+    <div class="box">
+      <div class="badge">SALE</div>
+      <div class="Product">
+        <img src="https://toptechkh.com/wp-content/uploads/2025/10/1-11-400x400.png" alt="">
+        <p>Mid Range PC Custom for Design & Gaming</p>
+      </div>
+      <div class="sp">
+        <p><strong> MB : </strong>MSI PRO B760M-A WIFI DDR5 </p>
+        <p><strong>CPU:</strong> Intel® Core™ i7-12700KF</p>
+        <p><strong>RAM:</strong>  16GB DDR5</p>
+        <p><strong>STORAGE : </strong> 1TB M.2  PCIe® 4.0</p>
+        <p><strong>GPU :</strong>RTX™ 5070 12G </p>
+        <p><strong>COOLING: </strong> Air Cooler</p>
+        <p><strong>POWER :</strong> 700W</p>
+        <p><strong>CASE :</strong> Cyber H1</p>
+      </div>
+      <div class="price">
+        <span>$569</span>
+      </div>
+      <button class="add-cart">Add to Cart</button>
+       <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+</div>
+     <!-- PC Build Box7 -->
+    <div class="box">
+      <div class="badge">SALE</div>
+      <div class="Product">
+        <img src="https://toptechkh.com/wp-content/uploads/2025/10/1-11-400x400.png" alt="">
+        <p>Mid Range PC Custom for Design & Gaming</p>
+      </div>
+      <div class="sp">
+        <p><strong> MB : </strong>MSI PRO B760M-A WIFI DDR5 </p>
+        <p><strong>CPU:</strong> Intel® Core™ i7-12700KF</p>
+        <p><strong>RAM:</strong>  16GB DDR5</p>
+        <p><strong>STORAGE : </strong> 1TB M.2  PCIe® 4.0</p>
+        <p><strong>GPU :</strong>RTX™ 5070 12G </p>
+        <p><strong>COOLING: </strong> Air Cooler</p>
+        <p><strong>POWER :</strong> 700W</p>
+        <p><strong>CASE :</strong> Cyber H1</p>
+      </div>
+      <div class="price">
+        <span>$569</span>
+      </div>
+      <button class="add-cart">Add to Cart</button>
+       <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+</div>
+     <!-- PC Build Box8-->
+    <div class="box">
+      <div class="badge">SALE</div>
+      <div class="Product">
+        <img src="https://toptechkh.com/wp-content/uploads/2025/10/1-11-400x400.png" alt="">
+        <p>Mid Range PC Custom for Design & Gaming</p>
+      </div>
+      <div class="sp">
+        <p><strong> MB : </strong>MSI PRO B760M-A WIFI DDR5 </p>
+        <p><strong>CPU:</strong> Intel® Core™ i7-12700KF</p>
+        <p><strong>RAM:</strong>  16GB DDR5</p>
+        <p><strong>STORAGE : </strong> 1TB M.2  PCIe® 4.0</p>
+        <p><strong>GPU :</strong>RTX™ 5070 12G </p>
+        <p><strong>COOLING: </strong> Air Cooler</p>
+        <p><strong>POWER :</strong> 700W</p>
+        <p><strong>CASE :</strong> Cyber H1</p>
+      </div>
+      <div class="price">
+        <span>$569</span>
+      </div>
+     <button class="add-cart">Add to Cart</button>
+       <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+</div>
+     <!-- PC Build Box9-->
+    <div class="box">
+      <div class="badge">SALE</div>
+      <div class="Product">
+        <img src="https://toptechkh.com/wp-content/uploads/2025/10/1-11-400x400.png" alt="">
+        <p>Mid Range PC Custom for Design & Gaming</p>
+      </div>
+      <div class="sp">
+        <p><strong> MB : </strong>MSI PRO B760M-A WIFI DDR5 </p>
+        <p><strong>CPU:</strong> Intel® Core™ i7-12700KF</p>
+        <p><strong>RAM:</strong>  16GB DDR5</p>
+        <p><strong>STORAGE : </strong> 1TB M.2  PCIe® 4.0</p>
+        <p><strong>GPU :</strong>RTX™ 5070 12G </p>
+        <p><strong>COOLING: </strong> Air Cooler</p>
+        <p><strong>POWER :</strong> 700W</p>
+        <p><strong>CASE :</strong> Cyber H1</p>
+      </div>
+      <div class="price">
+        <span>$569</span>
+      </div>
+    <button class="add-cart">Add to Cart</button>
+       <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+</div>
+     <!-- PC Build Box10 -->
+    <div class="box">
+      <div class="badge">SALE</div>
+      <div class="Product">
+        <img src="https://toptechkh.com/wp-content/uploads/2025/10/1-11-400x400.png" alt="">
+        <p>Mid Range PC Custom for Design & Gaming</p>
+      </div>
+      <div class="sp">
+        <p><strong> MB : </strong>MSI PRO B760M-A WIFI DDR5 </p>
+        <p><strong>CPU:</strong> Intel® Core™ i7-12700KF</p>
+        <p><strong>RAM:</strong>  16GB DDR5</p>
+        <p><strong>STORAGE : </strong> 1TB M.2  PCIe® 4.0</p>
+        <p><strong>GPU :</strong>RTX™ 5070 12G </p>
+        <p><strong>COOLING: </strong> Air Cooler</p>
+        <p><strong>POWER :</strong> 700W</p>
+        <p><strong>CASE :</strong> Cyber H1</p>
+      </div>
+      <div class="price">
+        <span>$569</span>
+      </div>
+     <button class="add-cart">Add to Cart</button>
+       <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+</div>
+     <!-- PC Build Box11 -->
+    <div class="box">
+      <div class="badge">SALE</div>
+      <div class="Product">
+        <img src="https://toptechkh.com/wp-content/uploads/2025/10/1-11-400x400.png" alt="">
+        <p>Mid Range PC Custom for Design & Gaming</p>
+      </div>
+      <div class="sp">
+        <p><strong> MB : </strong>MSI PRO B760M-A WIFI DDR5 </p>
+        <p><strong>CPU:</strong> Intel® Core™ i7-12700KF</p>
+        <p><strong>RAM:</strong>  16GB DDR5</p>
+        <p><strong>STORAGE : </strong> 1TB M.2  PCIe® 4.0</p>
+        <p><strong>GPU :</strong>RTX™ 5070 12G </p>
+        <p><strong>COOLING: </strong> Air Cooler</p>
+        <p><strong>POWER :</strong> 700W</p>
+        <p><strong>CASE :</strong> Cyber H1</p>
+      </div>
+      <div class="price">
+        <span>$569</span>
+      </div>
+     <button class="add-cart">Add to Cart</button>
+       <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+</div>
+     <!-- PC Build Box12 -->
+    <div class="box">
+      <div class="badge">SALE</div>
+      <div class="Product">
+        <img src="https://toptechkh.com/wp-content/uploads/2025/10/1-11-400x400.png" alt="">
+        <p>Mid Range PC Custom for Design & Gaming</p>
+      </div>
+      <div class="sp">
+        <p><strong> MB : </strong>MSI PRO B760M-A WIFI DDR5 </p>
+        <p><strong>CPU:</strong> Intel® Core™ i7-12700KF</p>
+        <p><strong>RAM:</strong>  16GB DDR5</p>
+        <p><strong>STORAGE : </strong> 1TB M.2  PCIe® 4.0</p>
+        <p><strong>GPU :</strong>RTX™ 5070 12G </p>
+        <p><strong>COOLING: </strong> Air Cooler</p>
+        <p><strong>POWER :</strong> 700W</p>
+        <p><strong>CASE :</strong> Cyber H1</p>
+      </div>
+      <div class="price">
+        <span>$569</span>
+      </div>
+     <button class="add-cart">Add to Cart</button>
+       <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+</div>
+     <!-- PC Build Box13 -->
+    <div class="box">
+      <div class="badge">SALE</div>
+      <div class="Product">
+        <img src="https://toptechkh.com/wp-content/uploads/2025/10/1-11-400x400.png" alt="">
+        <p>Mid Range PC Custom for Design & Gaming</p>
+      </div>
+      <div class="sp">
+        <p><strong> MB : </strong>MSI PRO B760M-A WIFI DDR5 </p>
+        <p><strong>CPU:</strong> Intel® Core™ i7-12700KF</p>
+        <p><strong>RAM:</strong>  16GB DDR5</p>
+        <p><strong>STORAGE : </strong> 1TB M.2  PCIe® 4.0</p>
+        <p><strong>GPU :</strong>RTX™ 5070 12G </p>
+        <p><strong>COOLING: </strong> Air Cooler</p>
+        <p><strong>POWER :</strong> 700W</p>
+        <p><strong>CASE :</strong> Cyber H1</p>
+      </div>
+      <div class="price">
+        <span>$569</span>
+      </div>
+      <button class="add-cart">Add to Cart</button>
+       <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+
+   </div>
+         <!-- All in one 1 -->
+    <div class="box">
+      <div class="badge">SALE</div>
+      <div class="Product">
+        <img src="https://toptechkh.com/wp-content/uploads/2025/07/2-5-400x400.webp" alt="">
+        <p>Lenvo IdeaCentre AIO i (24″, 9) 24IRH9</p>
+      </div>
+      <div class="sp">
+        <p><strong> MB : </strong>MSI PRO B760M-A WIFI DDR5 </p>
+        <p><strong>CPU:</strong> Intel® Core™ i7-12700KF</p>
+        <p><strong>RAM:</strong>  16GB DDR5</p>
+        <p><strong>STORAGE : </strong> 1TB M.2  PCIe® 4.0</p>
+        <p><strong>GPU :</strong>RTX™ 5070 12G </p>
+        <p><strong>COOLING: </strong> Air Cooler</p>
+        <p><strong>POWER :</strong> 700W</p>
+        <p><strong>CASE :</strong> Cyber H1</p>
+      </div>
+      <div class="price">
+        <span>$569</span>
+      </div>
+      <button class="add-cart">Add to Cart</button>
+       <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+
+​​​​​​   </div>
+   <!-- All in one 2 -->
+    <div class="box">
+      <div class="badge">SALE</div>
+      <div class="Product">
+        <img src="https://toptechkh.com/wp-content/uploads/2025/10/1-19.jpg" alt="">
+        <p>ASUS V400 AiO V440VAK-WPC239W</p>
+      </div>
+      <div class="sp">
+        <p><strong> MB : </strong>MSI PRO B760M-A WIFI DDR5 </p>
+        <p><strong>CPU:</strong> Intel® Core™ i7-12700KF</p>
+        <p><strong>RAM:</strong>  16GB DDR5</p>
+        <p><strong>STORAGE : </strong> 1TB M.2  PCIe® 4.0</p>
+        <p><strong>GPU :</strong>RTX™ 5070 12G </p>
+        <p><strong>COOLING: </strong> Air Cooler</p>
+        <p><strong>POWER :</strong> 700W</p>
+        <p><strong>CASE :</strong> Cyber H1</p>
+      </div>
+      <div class="price">
+        <span>$569</span>
+      </div>
+      <button class="add-cart">Add to Cart</button>
+       <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+   </div>
+   <!-- All in one 3 -->
+    <div class="box">
+      <div class="badge">SALE</div>
+      <div class="Product">
+        <img src="https://toptechkh.com/wp-content/uploads/2025/08/1-4-400x400.jpg" alt="">
+        <p>Lenovo Go Multi Wireless Mouse</p>
+      </div>
+      
+      <div class="price">
+        <span>$69</span>
+      </div>
+      <button class="add-cart">Add to Cart</button>
+       <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+   </div>
+   <!-- All in one 4-->
+    <div class="box">
+      <div class="badge">SALE</div>
+      <div class="Product">
+        <img src="https://toptechkh.com/wp-content/uploads/2025/10/4-4-400x400.jpg" alt="">
+        <p>ASUS ROG Gladius III Wireless AimPoint Gaming Mouse</p>
+      </div>
+      
+      <div class="price">
+        <span>$79</span>
+      </div>
+      <button class="add-cart">Add to Cart</button>
+       <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+   </div>
+   <!-- All in one  -->
+    <div class="box">
+      <div class="badge">SALE</div>
+      <div class="Product">
+        <img src="https://toptechkh.com/wp-content/uploads/2025/07/2-9-400x400.webp" alt="">
+        <p>MSI Claw A8 BZ2EM-020KH</p>
+      </div>
+      <div class="sp">
+        <p><strong>  CPU:</strong>AMD Ryzen™ Z2 Extreme </p>
+        <p><strong>Graphic: </strong> AMD Radeon™ Graphics</p>
+        <p><strong>RAM:</strong>  1TB PCIe® 4.0</p>
+        <p><strong>STORAGE : </strong> 1TB M.2  PCIe® 4.0</p>
+        <p><strong>Display:</strong>8” FHD+,120Hz </p>
+        <p><strong>OS: </strong>Windows 11 Home </p>
+        <p><strong>Warranty:</strong> 1-Year Warranty </p>   
+      </div>
+      <div class="price">
+        <span>$879.00</span>
+      </div>
+      <button class="add-cart">Add to Cart</button>
+       <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+   </div>
+   <!-- All in one  -->
+    <div class="box">
+      <div class="badge">SALE</div>
+      <div class="Product">
+        <img src="https://toptechkh.com/wp-content/uploads/2025/07/2-8-400x400.webp" alt="">
+        <p>MSI Claw A8 BZ2EM-021KH</p>
+      </div>
+      <div class="sp">
+        <p><strong>  CPU:</strong>AMD Ryzen™ Z2 Extreme </p>
+        <p><strong>Graphic: </strong> AMD Radeon™ Graphics</p>
+        <p><strong>RAM:</strong>  1TB PCIe® 4.0</p>
+        <p><strong>STORAGE : </strong> 1TB M.2  PCIe® 4.0</p>
+        <p><strong>Display:</strong>8” FHD+,120Hz </p>
+        <p><strong>OS: </strong>Windows 11 Home </p>
+        <p><strong>Warranty:</strong> 1-Year Warranty </p>   
+      </div>
+      <div class="price">
+        <span>$879.00</span>
+      </div>
+      <button class="add-cart">Add to Cart</button>
+       <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+   </div>
+   <!-- All in one 5-->
+    <div class="box">
+      <div class="badge">SALE</div>
+      <div class="Product">
+        <img src="https://toptechkh.com/wp-content/uploads/2025/11/1-9-400x400.jpg" alt="">
+        <p>ASUS ROG Gladius III Wireless AimPoint Gaming Mouse</p>
+      </div>
+      
+      <div class="price">
+        <span>$685.00</span>
+      </div>
+      <button class="add-cart">Add to Cart</button>
+       <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+   </div>
+   <!-- All in one 6-->
+    <div class="box">
+      <div class="badge">SALE</div>
+      <div class="Product">
+        <img src="https://toptechkh.com/wp-content/uploads/2025/11/1-1-400x400.jpg" alt="">
+        <p>ASUS ROG Astral GeForce RTX™ 5080 16GB GDDR7 OC</p>
+      </div>
+      
+      <div class="price">
+        <span>$1,799.00</span>
+      </div>
+      <button class="add-cart">Add to Cart</button>
+       <div class="icons">
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+    <i class="fa-regular fa-eye"></i>
+  </div>
+   </div>
+   </div>
+ </div>
+
+  <!--  ================== CONTACT SECTION (Commented) ================== -->
+  
+   <div id="c" class="contact-container">
+    <h2>Contact Us</h2>
+    <div class="contact-section contact-box">
+      <div>
+        <h3>Sale Showroom</h3>
+        <p>Tel: 092 626 092<br>Tel: 069 800 577</p>
+        <p>Telegram:<br>
+          <a href="#">Top Tech Computer Sale 1</a><br>
+          <a href="#">Top Tech Computer Sale 2</a>
+        </p>
+      </div>
+      <div>
+        <h3>Top Tech Service</h3>
+        <p>Tel: 092 577 092<br>Tel: 010 908 777</p>
+        <p>Telegram:<br>
+          <a href="#">Top Tech Service</a>
+        </p>
+      </div>
+    </div>
+    <div class="contact-section">
+      <h3>Address</h3>
+      <p>
+        អាសយដ្ឋាន៖ ផ្លូវលេខ 275E, ផ្លូវ 128, កំបូលកៀរ កំពូល 128, ភ្នំពេញ<br>
+        Address: 275Eo, Street 128, Kampuchea Krom Blvd (128), Phnom Penh.
+      </p>
+      <p>Email: toptechcomputerkh@gmail.com</p>
+    </div>
+    <div class="contact-section map">
+      <h3>Location on Map</h3>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d391.256497632613!2d104.884!3d11.565!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sTop%20Tech%20Computer!5e0!3m2!1sen!2skh!4v000000"></iframe>
+    </div>
+    <hr>
+    
+  
+       <!-- Bottom Section: Social Icons + Subscribe -->
+    <div class="footer-bottom-section">
+        <div class="IO">
+        <a href="#" class="icon-link"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="icon-link"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="icon-link"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="icon-link"><i class="fab fa-linkedin"></i></a>
+     </div>
+
+      <div class="subscribe-box">
+        <input type="email" placeholder="Email address">
+        <button>Subscribe</button>
+      </div>
+    </div>
+   
+ 
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
